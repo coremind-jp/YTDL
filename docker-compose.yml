@@ -1,0 +1,15 @@
+name: yt-donwloader
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: application
+    volumes:
+      - ./src:${SOURCE_DIR}
+      - ./resources:${RES_DIR}
+      - ./logs:${LOG_DIR}
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"

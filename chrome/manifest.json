@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "YT Audio Downloader",
+    "version": "1.0",
+    "permissions": [
+      "activeTab",
+      "downloads"
+    ],
+    "host_permissions": [
+      "http://localhost:8000/*"
+    ],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
