@@ -1,6 +1,6 @@
 {
     "manifest_version": 3,
-    "name": "YT Audio Downloader",
+    "name": "Youtube Downloader",
     "version": "1.0",
     "permissions": [
       "activeTab",
@@ -9,7 +9,13 @@
     "host_permissions": [
       "http://localhost:8000/*"
     ],
+    "icons": {
+      "128": "images/ytdl-128.png"
+    },
     "action": {
-      "default_popup": "popup.html"
+      "default_popup": "popup.html",
+      "default_icon": {
+        "128": "images/ytdl-128.png"
+      }
     }
   }
